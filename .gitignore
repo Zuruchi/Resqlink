@@ -1,0 +1,83 @@
+# ----------------------------
+# PYTHON / DJANGO
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+env/
+venv/
+ENV/
+.idea/
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+*.cover
+*.coverage
+*.mo
+*.db
+
+# Django Stuff:
+*.mo
+*.pot
+*.py[co]
+*~
+staticfiles/
+media/
+
+# Environment Variables
+.env
+.env.*
+*.env
+
+# ----------------------------
+# NODE / REACT / FRONTEND
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# vite/next/cache
+dist/
+.next/
+.vite/
+.cache/
+out/
+
+# ----------------------------
+# OS Files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# IDE
+# ----------------------------
+.vscode/
+.idea/
+
+# ----------------------------
+# Docker
+# ----------------------------
+docker-data/
